@@ -1,5 +1,5 @@
 # Lab 5 : Du Notebook au Déploiement Conteneurisé d’un Modèle de Machine Learning
-## Étape 1 : Vérifier l’installation de Docker
+## Étape 1 : Vérifier l’installation de Docker.
 
 Lors de cette étape, Docker a été vérifié avec succès sur la machine. La commande `docker --version` confirme que Docker est bien installé et opérationnel, avec une version valide affichée dans le terminal. Ensuite, la commande `docker ps` a permis de vérifier que le démon Docker fonctionne correctement, même si aucun conteneur n’est encore en cours d’exécution. Cette étape valide que l’environnement est prêt pour la suite du déploiement et de la conteneurisation du modèle de Machine Learning.
 
